@@ -1,0 +1,21 @@
+{
+  "name": "zero-to-tech-4-1",
+  "version": "1.0.0",
+  "description": "> 这是 **零到全栈 · 模块 4.1：现代前端第一步——模块化** 的配套代码。",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "vite": "^8.3.8"
+  },
+  "dependencies": {
+    "animejs": "^4.5.0"
+  }
+}

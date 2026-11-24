@@ -7,9 +7,8 @@
 ## 当前可用
 
 - [`zero-to-tech-4-1/`](./zero-to-tech-4-1) —— **模块 4.1：现代前端第一步——模块化**
-  - 双页面网站（个人主页 + 文字实验室）的**起点版本**
-  - 用的是传统 `<script>` 标签 + window 全局变量的写法
-  - 跟着这一节的课件，你会把它一步步改造成 ES 模块化的版本
+  - 双页面网站（个人主页 + 文字实验室）的 **ES 模块版**
+  - 目录里的 README 保留了从传统 `<script>` 写法迁移到 ES 模块的步骤
 
 - [`zero-to-tech-4-3/`](./zero-to-tech-4-3) —— **模块 4.3：React 登场——组件的规则**
   - 同一个双页面网站的 **React 版终点**：两页都做成 React 组件，整个项目只剩一个空壳 `index.html`
@@ -48,7 +47,7 @@ git clone https://github.com/joylibo/zero-to-tech-demos.git
 cd zero-to-tech-demos/zero-to-tech-4-1
 ```
 
-- **4-1 这种 vanilla 版**：双击 `index.html` 就能在浏览器里看到网站跑起来。
+- **4-1 这种原生 JavaScript 版**：进入目录后运行 `python -m http.server 8000`，打开 `http://localhost:8000/`。
 - **4-3 这种 React 版**：先 `npm install`，再 `npm run dev`，按提示打开 `localhost` 地址。
 - **5-5 这种"替换文件"版**：不用单独跑，把里面的文件覆盖你自己项目里的同名文件即可（详见它的 README）。
 
